@@ -82,6 +82,7 @@ import SupportProjectOverview, {
   supportOverviewLoader,
 } from "./routes/SupportProjectOverview.jsx";
 import SupportStatus, { supportStatusLoader } from "./routes/SupportStatus.jsx";
+import AdminDashboardLayout from "./routes/layouts/AdminDashboardLayout.jsx";
 
 const router = createBrowserRouter([
   {
@@ -267,6 +268,7 @@ const router = createBrowserRouter([
         ],
         loader: startProjectLoader,
       },
+      { path: "/admin", element: <AdminDashboardLayout /> },
     ],
   },
 ]);
